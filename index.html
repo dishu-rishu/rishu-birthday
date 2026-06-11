@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Rishu ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff0066,#ff4d88,#ff99cc);
+min-height:100vh;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff0066;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+margin:10px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.card{
+display:none;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:20px;
+margin:20px auto;
+width:90%;
+max-width:800px;
+border-radius:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+border:3px solid white;
+}
+
+.letter{
+text-align:left;
+line-height:1.8;
+font-size:18px;
+}
+
+.reasons{
+text-align:left;
+font-size:20px;
+line-height:2;
+}
+
+input{
+padding:15px;
+border:none;
+border-radius:20px;
+font-size:18px;
+width:250px;
+text-align:center;
+}
+
+.heart{
+position:fixed;
+color:white;
+animation:float 6s linear infinite;
+font-size:25px;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:1;
+}
+to{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+</style>
+</head>
+<body>
+
+<audio autoplay loop>
+<source src="love-song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Rishu ❤️</h1>
+
+<div id="login">
+
+<h2>Enter the Secret Password 🔐</h2>
+<br>
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<br><br>
+
+<button onclick="checkPassword()">Unlock ❤️</button>
+
+</div>
+
+<div id="menu" style="display:none;">
+
+<h2>Welcome My Birthday Boy 🎉</h2>
+
+<p style="font-size:22px;margin-top:15px;">
+Choose Your Surprise ❤️
+</p>
+
+<br>
+
+<button onclick="showSection('letter')">💌 Open Letter</button>
+
+<button onclick="showSection('gallery')">📸 Our Memories</button>
+
+<button onclick="showSection('reasons')">❤️ Why I Love You</button>
+
+</div>
+
+<div id="letter" class="card">
+<h2>💌 Letter For My Love</h2>
+
+<div class="letter">
+
+<p>
+
+Happy Birthday, My Love ❤️<br><br>
+
+Mere pyaare se babu ji 😘,<br><br>
+
+Sabse pehle, Happy Birthday to the most precious person in my life 🎂❤️
+
+Aaj tumhara special day hai aur main bas itna kehna chahti hoon ki main kitni thankful hoon ki tum meri life mein aaye. Kabhi kabhi mujhe lagta hai ki universe ne mujhe tumse milwa kar meri life ka sabse beautiful gift de diya. ❤️<br><br>
+
+Honestly, main roz God aur tumhari mummy ka thank you karti hoon ki unhone is duniya mein tum jaisa insaan bheja... mere liye 😚<br><br>
+
+Tum mere liye sirf boyfriend nahi ho, tum meri comfort place ho, meri happiness ho, meri safe space ho. Jab bhi kuch bura hota hai mera pehla thought tum hote ho. Jab bhi kuch achha hota hai tab bhi main sabse pehle tumhare saath share karna chahti hoon. ❤️<br><br>
+
+Humari journey perfect nahi rahi hai. Humne fights ki hain, misunderstandings hui hain, kabhi kabhi hum dono hurt bhi hue hain. Lekin humne kabhi ek dusre ko chhodne ka option nahi choose kiya. Aur mujhe iss baat par hum par bahut proud feel hota hai. ❤️<br><br>
+
+Tum meri life ka woh chapter ho jo main kabhi end nahi karna chahti. Tum sach mein meri aadat ban chuke ho. 🥹❤️<br><br>
+
+I love you more than words can ever explain mere kuchhu puchhu babu ji 😘❤️<br><br>
+
+Thank you for loving me. Thank you for understanding me. Thank you for staying. Thank you for being YOU. ❤️<br><br>
+
+Happy Birthday meri jaan 🎂❤️✨<br><br>
+
+Forever yours,<br>
+Dishu ki Mummy 🎀🧿
+
+</p>
+
+</div>
+
+</div>
+
+<div id="gallery" class="card">
+
+<h2>📸 Our Beautiful Memories</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+
+</div>
+
+</div>
+
+<div id="reasons" class="card">
+
+<h2>❤️ 10 Reasons Why I Love You</h2>
+
+<div class="reasons">
+
+1. Your smile 😊<br>
+2. Your caring nature ❤️<br>
+3. The way you support me 🤗<br>
+4. Your cute messages 💌<br>
+5. Your voice 🎶<br>
+6. Your honesty 💕<br>
+7. Your kindness 🌹<br>
+8. The way you understand me 🥹<br>
+9. How safe I feel with you ❤️<br>
+10. Because you're YOU 😘❤️
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+let pass=document.getElementById("password").value;
+
+if(pass==="Dishu"){
+
+document.getElementById("login").style.display="none";
+document.getElementById("menu").style.display="block";
+
+}else{
+
+alert("Wrong Password 😜");
+}
+}
+
+function showSection(id){
+
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display="none";
+});
+
+document.getElementById(id).style.display="block";
+}
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.classList.add("heart");
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
+<br><br>
+<button onclick="showSection('final')">🎁 One Last Surprise</button>
+<div id="final" class="card">
+
+<h1>🎂 The End... But Not Really ❤️</h1>
+
+<p style="font-size:22px; line-height:1.8;">
+
+If you've reached here, that means you've unlocked every little surprise I made for you. 🥹❤️
+
+I know this website isn't a big gift, but every page, every word, every photo and every little detail was made with one thing only...
+
+✨ LOVE ✨
+
+Thank you for being my favourite person,
+my comfort place,
+my safe space,
+and my happiest memory. ❤️
+
+No matter how many birthdays come and go,
+my wish will always be the same:
+
+🌹 May you always smile.
+🌹 May you always be happy.
+🌹 And may I always be a part of that happiness.
+
+And now, Birthday Boy...
+
+This website may be ending here,
+
+But my love for you never will. ❤️
+
+Happy Birthday once again,
+Mere Rishu Roy. 🎂❤️
+
+I love you yesterday,
+I love you today,
+and I'll love you tomorrow too. ❤️
+
+Forever Yours,
+
+🎀 Dishu ki Mummy 🧿
+
+</p>
+
+<br>
+
+<h2>❤️ THE END ❤️</h2>
+
+<p>
+Thank you for visiting my little world. ✨
+</p>
+
+</div>
